@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Teste psicotécnico para concurso público - Administração Pública, Topografia, Ética e Cultura Geral">
+  <title>Teste Psicotécnico — Concurso Público</title>
+  <link rel="stylesheet" href="assects/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <span class="eyebrow">PLATAFORMA DE AVALIAÇÃO</span>
+      <h1>Teste Psicotécnico — Concurso Público</h1>
+    </div>
+    <div class="timer" id="timer">90:00</div>
+  </header>
+
+  <main class="container">
+    <section id="startScreen" class="card start-screen">
+      <h2>Teste de Conhecimentos e Raciocínio</h2>
+      <p>60 questões de escolha múltipla, distribuídas por quatro áreas.</p>
+      <div class="areas">
+        <div><strong>15</strong><span>Administração Pública</span></div>
+        <div><strong>15</strong><span>Topografia</span></div>
+        <div><strong>15</strong><span>Ética e Deontologia</span></div>
+        <div><strong>15</strong><span>Cultura Geral</span></div>
+      </div>
+      <ul>
+        <li>Tempo máximo: 90 minutos.</li>
+        <li>Uma resposta correta por questão.</li>
+        <li>As questões são apresentadas em ordem aleatória.</li>
+        <li>Ao terminar, será apresentada a pontuação e a correção.</li>
+      </ul>
+      <button id="startBtn" class="btn primary">Iniciar Teste</button>
+    </section>
+
+    <section id="examScreen" class="hidden">
+      <div class="progress-card card">
+        <div class="progress-top">
+          <span id="questionCounter">Questão 1 de 60</span>
+          <span id="answeredCounter">Respondidas: 0/60</span>
+        </div>
+        <div class="progress-track"><div id="progressBar"></div></div>
+      </div>
+
+      <div class="exam-layout">
+        <article class="card question-card">
+          <div class="question-meta">
+            <span id="categoryBadge" class="badge">Categoria</span>
+            <span id="questionNumber">01</span>
+          </div>
+          <h2 id="questionText"></h2>
+          <div id="options" class="options"></div>
+          <div class="navigation">
+            <button id="prevBtn" class="btn secondary">← Anterior</button>
+            <button id="nextBtn" class="btn primary">Próxima →</button>
+          </div>
+        </article>
+
+        <aside class="card navigator">
+          <h3>Navegação</h3>
+          <div id="questionGrid" class="question-grid"></div>
+          <button id="finishBtn" class="btn danger full">Finalizar Teste</button>
+        </aside>
+      </div>
+    </section>
+
+    <section id="resultScreen" class="hidden">
+      <div class="card result-card">
+        <span class="eyebrow">RESULTADO FINAL</span>
+        <h2 id="resultTitle">Avaliação concluída</h2>
+        <div class="score-circle"><span id="scorePercent">0%</span></div>
+        <p id="scoreText"></p>
+        <div class="result-grid" id="categoryResults"></div>
+        <div class="result-actions">
+          <button id="reviewBtn" class="btn secondary">Rever Correção</button>
+          <button id="restartBtn" class="btn primary">Novo Teste</button>
+        </div>
+      </div>
+
+      <div id="reviewSection" class="card review hidden">
+        <h2>Correção detalhada</h2>
+        <div id="reviewList"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>Plataforma demonstrativa de avaliação • HTML + CSS + JavaScript</footer>
+  <script src="assects/js/script.js"></script>
+</body>
+</html>
